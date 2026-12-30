@@ -28,6 +28,7 @@ TOPIC_PATTERNS = {
         r"diarrea\w*",
         r"\bculo\b",
         r"\bba[nñ]o\b",
+        r"pedo\w*",
     ],
 }
 
