@@ -554,7 +554,7 @@ async function init() {
     updateDashboard();
     renderTopics();
     const latestPoop = rows.reduce((latest, row) => row.date > latest.date ? row : latest, rows[0]);
-    $("#status-count").textContent = `${formatNumber(rows.length)} registros sincronizados ·`;
+    $("#status-count").textContent = `${formatNumber(rows.length)} registros sincronizados`;
     $("#status-text").textContent = `última cagada: ${formatTimestamp(latestPoop.date)}`;
     $("#admin-trigger").addEventListener("click", openAdminModal);
     $("#admin-close").addEventListener("click", closeAdminModal);
